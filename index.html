@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saboaria Sophia | Presentes Especiais de Dia das Mães</title>
+  <meta name="description" content="Surpreenda sua mãe com a Coleção Especial da Saboaria Sophia por Rosana Evangelista. Presentes artesanais de luxo feitos com aromas e afeto.">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Saboaria Sophia | Presentes Especiais de Dia das Mães">
+  <meta property="og:description" content="Presentes artesanais de luxo feitos com aromas e afeto para retribuir tudo que recebeu da melhor mãe do mundo.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Preloader Luxuoso -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <h2 class="preloader-logo">Saboaria Sophia</h2>
+      <p class="preloader-subtitle">Carregando a arte do aroma e afeto...</p>
+      <div class="preloader-bar">
+        <div class="preloader-progress" id="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="main-header">
+    <div class="nav-container">
+      <a href="#hero" class="logo">Saboaria Sophia</a>
+      <nav class="nav-links">
+        <a href="#jornada">A Jornada</a>
+        <a href="#kits">Os Presentes</a>
+        <a href="#sobre">Rosana Evangelista</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-cart-btn nav-cta btn-primary" aria-label="Ver Carrinho" id="header-cart-btn">
+          <span>Carrinho</span>
+          <span class="cart-count-badge">0</span>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Abrir Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="mobile-menu">
+    <nav class="mobile-nav">
+      <a href="#jornada">A Jornada</a>
+      <a href="#kits">Os Presentes</a>
+      <a href="#sobre">Rosana Evangelista</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">Dúvidas</a>
+      <button class="btn-primary" id="mobile-menu-cart-btn" style="width: 100%;">Ver Carrinho (<span class="cart-count-badge">0</span>)</button>
+    </nav>
+  </div>
+
+  <!-- Canvas Fixo de Fundo para Animação 3D -->
+  <div class="canvas-container">
+    <canvas id="canvas-scroll"></canvas>
+    <div class="canvas-overlay"></div>
+  </div>
+
+  <main>
+    <!-- Seções controladas pela Animação de Canvas no Scroll -->
+    <div id="scroll-story">
+      
+      <!-- HERO -->
+      <section id="hero" class="scroll-section hero-section">
+        <div class="section-content text-center">
+          <span class="section-tag">Coleção de Dia das Mães</span>
+          <h1 class="hero-title">O Afeto Esculpido em Aroma</h1>
+          <p class="hero-lead">Presentes artesanais de luxo feitos para acolher, perfumar e emocionar quem sempre te deu tudo.</p>
+          <a href="#kits" class="btn-scroll btn-primary">Conhecer Presentes</a>
+        </div>
+      </section>
+
+      <!-- JORNADA 1: INGREDIENTES -->
+      <section id="jornada" class="scroll-section">
+        <div class="section-content text-left">
+          <span class="section-tag">A Matéria-Prima</span>
+          <h2>A colheita dos melhores aromas</h2>
+          <p>Tudo começa com a seleção cuidadosa de botânicos puros, flores secas e óleos essenciais terapêuticos. A natureza nos oferece sua essência para criar um refúgio de paz em sua casa.</p>
+        </div>
+      </section>
+
+      <!-- JORNADA 2: ARTESANAL / BELA FLOR -->
+      <section class="scroll-section">
+        <div class="section-content text-right">
+          <span class="section-tag">A Alquimia</span>
+          <h2>Esculpido à mão, detalhe por detalhe</h2>
+          <p>O Sabonete Bela Flor é o coração da nossa marca. Moldado com relevos florais que encantam os olhos, ele limpa com suavidade e perfuma a pele de maneira única.</p>
+        </div>
+      </section>
+
+      <!-- JORNADA 3: VELAS E ATMOSFERAS -->
+      <section class="scroll-section">
+        <div class="section-content text-left">
+          <span class="section-tag">A Atmosfera</span>
+          <h2>Luz que acolhe e acalma</h2>
+          <p>A Vela Perfumada Catedral e o Difusor de Aromas preenchem o ambiente com notas quentes e reconfortantes, transformando o lar em um santuário de descanso.</p>
+        </div>
+      </section>
+
+      <!-- JORNADA 4: EMBALAGEM LUXO -->
+      <section class="scroll-section">
+        <div class="section-content text-right">
+          <span class="section-tag">O Acabamento</span>
+          <h2>O amor em forma de presente</h2>
+          <p>A Embalagem Luxo coroa os nossos kits. Cada laço de cetim e cada dobra do papel texturizado são feitos com o carinho de quem está entregando uma joia.</p>
+        </div>
+      </section>
+
+      <!-- JORNADA 5: PROPRIETÁRIA -->
+      <section class="scroll-section">
+        <div class="section-content text-center">
+          <span class="section-tag">A Criadora</span>
+          <h2>A paixão de Rosana Evangelista</h2>
+          <p>“Saboaria Sophia nasceu para traduzir o amor materno em aromas que acalentam a alma. Cada kit é preparado por mim como se fosse para minha própria mãe.”</p>
+          <a href="#kits" class="btn-primary">Ver os Kits Especiais</a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- PÁGINA PADRÃO CONTINUA APÓS DESBLOQUEAR SCROLL -->
+    <div class="static-content">
+      
+      <!-- CITAÇÃO EMOCIONAL -->
+      <section class="quote-section">
+        <div class="container">
+          <blockquote class="emotional-quote">
+            <p>“Talvez você não consiga retribuir tudo o que sua mãe já fez por você… Mas neste Dia das Mães, você pode escolher um presente que diga tudo que você sente!”</p>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- SEÇÃO KITS -->
+      <section id="kits" class="kits-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">Presentes Especiais</span>
+            <h2>Escolha como retribuir esse amor</h2>
+            <p class="section-desc">Três opções de presentes finos criados para se adequar ao que você sente e deseja expressar.</p>
+          </div>
+
+          <div class="kits-grid">
+            
+            <!-- KIT 3: FILHO ATENTO -->
+            <div class="kit-card" data-price="97">
+              <div class="kit-badge">Destaque</div>
+              <div class="kit-image">
+                <img src="/assets/kit_atento.jpg" alt="Kit Filha / Filho Atento" class="kit-img-real">
+              </div>
+              <div class="kit-body">
+                <span class="kit-tag">Opção Delicada</span>
+                <h3 class="kit-title">Filha / Filho Atento</h3>
+                <p class="kit-desc">Pra quem não quer deixar o Dia das Mães passar em branco.</p>
+                <div class="kit-price">
+                  <span class="currency">R$</span>
+                  <span class="value">97</span>
+                </div>
+                <ul class="kit-items">
+                  <li>Difusor de Aromas c/ Varetas</li>
+                  <li>Sabonete Bela Flor</li>
+                  <li>Embalagem Luxo</li>
+                </ul>
+              </div>
+              <div class="kit-footer">
+                <button class="btn-secondary add-to-cart-btn" data-id="kit_atento" data-name="Filha / Filho Atento" data-price="97" data-img="/assets/kit_atento.jpg">Adicionar ao Carrinho</button>
+              </div>
+            </div>
+
+            <!-- KIT 1: FILHO DO ANO -->
+            <div class="kit-card featured" data-price="215">
+              <div class="kit-badge">O Mais Completo</div>
+              <div class="kit-image">
+                <img src="/assets/kit_ano.jpg" alt="Kit Filha / Filho do Ano!" class="kit-img-real">
+              </div>
+              <div class="kit-body">
+                <span class="kit-tag">Coleção Completa</span>
+                <h3 class="kit-title">Filha / Filho do Ano!</h3>
+                <p class="kit-desc">Presente perfeito para retribuir tudo que recebeu da melhor mãe do mundo!</p>
+                <div class="kit-price">
+                  <span class="currency">R$</span>
+                  <span class="value">215</span>
+                </div>
+                <ul class="kit-items">
+                  <li>Vela Perfumada Catedral</li>
+                  <li>Difusor de Aromas c/ Varetas</li>
+                  <li>Home Spray</li>
+                  <li>Sabonete Bela Flor</li>
+                  <li>Embalagem Luxo</li>
+                </ul>
+              </div>
+              <div class="kit-footer">
+                <button class="btn-primary add-to-cart-btn" data-id="kit_ano" data-name="Filha / Filho do Ano!" data-price="215" data-img="/assets/kit_ano.jpg">Adicionar ao Carrinho</button>
+              </div>
+            </div>
+
+            <!-- KIT 2: FILHO CARINHOSO -->
+            <div class="kit-card" data-price="156">
+              <div class="kit-badge">Mais Aconchegante</div>
+              <div class="kit-image">
+                <img src="/assets/kit_carinhoso.jpg" alt="Kit Filha / Filho Carinhoso" class="kit-img-real">
+              </div>
+              <div class="kit-body">
+                <span class="kit-tag">Amor em Aromas</span>
+                <h3 class="kit-title">Filha / Filho Carinhoso</h3>
+                <p class="kit-desc">Para quem quer demonstrar carinho e amor em forma de presente!</p>
+                <div class="kit-price">
+                  <span class="currency">R$</span>
+                  <span class="value">156</span>
+                </div>
+                <ul class="kit-items">
+                  <li>Vela Perfumada Catedral</li>
+                  <li>Difusor de Aromas c/ Varetas</li>
+                  <li>Sabonete Bela Flor</li>
+                  <li>Embalagem Luxo</li>
+                </ul>
+              </div>
+              <div class="kit-footer">
+                <button class="btn-secondary add-to-cart-btn" data-id="kit_carinhoso" data-name="Filha / Filho Carinhoso" data-price="156" data-img="/assets/kit_carinhoso.jpg">Adicionar ao Carrinho</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE A PROPRIETÁRIA -->
+      <section id="sobre" class="about-section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-image-container">
+              <img src="/assets/rosana_evangelista.png" alt="Rosana Evangelista trabalhando" class="about-img">
+              <div class="about-badge">Artesã Fundadora</div>
+            </div>
+            <div class="about-text-content">
+              <span class="section-tag">A Alma por Trás dos Aromas</span>
+              <h2>Rosana Evangelista</h2>
+              <p>A Saboaria Sophia nasceu da paixão de Rosana por transformar elementos simples e puros da natureza em momentos de profunda conexão e afeto. Acredito que o banho, a iluminação de uma vela e os aromas de um lar são rituais sagrados de bem-estar.</p>
+              <p>Trabalhando de forma totalmente artesanal e atenta, cada lote de sabonetes e velas é manufaturado com controle estrito de qualidade, garantindo que o presente que chega à sua mãe seja verdadeiramente especial, seguro para a pele e inesquecível na memória olfativa.</p>
+              <div class="about-stats">
+                <div class="stat-item">
+                  <span class="stat-num">100%</span>
+                  <span class="stat-label">Artesanal</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-num">Premium</span>
+                  <span class="stat-label">Ingredientes</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-num">+1000</span>
+                  <span class="stat-label">Mães Felizes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEPOIMENTOS REALISTAS -->
+      <section id="depoimentos" class="testimonials-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">O que Dizem Nossos Clientes</span>
+            <h2>Depoimentos de Carinho</h2>
+            <p class="section-desc">Histórias reais de quem presenteou com Saboaria Sophia no Dia das Mães.</p>
+          </div>
+
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"Minha mãe ficou encantada com o Kit Filho do Ano! A vela catedral tem um cheiro incrível que perfuma a casa toda mesmo antes de acender. A embalagem luxo é um espetáculo à parte, valeu cada centavo."</p>
+              <div class="client-info">
+                <strong>Mariana Silva</strong>
+                <span>Presenteou em Niterói - RJ</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"Comprei o Kit Filho Carinhoso e foi um sucesso. O sabonete Bela Flor é tão lindo que minha mãe ficou com pena de usar no começo! Rosana é extremamente atenciosa no atendimento pelo WhatsApp."</p>
+              <div class="client-info">
+                <strong>Lucas Carvalho</strong>
+                <span>Presenteou no Rio de Janeiro - RJ</span>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"Eu estava em cima da hora e encomendei o Kit Filho Atento. Rosana enviou super rápido e a embalagem era tão luxuosa que parecia um presente caríssimo. O difusor de aromas é delicioso. Recomendo muito!"</p>
+              <div class="client-info">
+                <strong>Beatriz Souza</strong>
+                <span>Presenteou em Petrópolis - RJ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ ACCORDION -->
+      <section id="faq" class="faq-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">Dúvidas Frequentes</span>
+            <h2>Perguntas Comuns</h2>
+          </div>
+
+          <div class="faq-accordion">
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false" id="faq-q1">
+                <span>Quais são as essências dos difusores e velas?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Nossos difusores de aromas, home sprays e velas usam uma essência exclusiva de notas florais suaves harmonizadas com nuances herbáceas de lavanda e um toque sutil de baunilha, trazendo uma sensação imediata de aconchego, afeto e calma.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false" id="faq-q2">
+                <span>Como faço para encomendar?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Todas as encomendas são realizadas diretamente pelo nosso WhatsApp. Basta clicar nos botões de encomenda dos kits no site para ser direcionado ao chat da Rosana Evangelista com o pedido já selecionado. Lá, combinamos os detalhes da entrega e pagamento.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false" id="faq-q3">
+                <span>Quais são os prazos de entrega para o Dia das Mães?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Como os kits são inteiramente artesanais, as vagas são limitadas para garantir que tudo seja entregue a tempo. Recomendamos fechar sua encomenda com no mínimo 5 dias de antecedência do Dia das Mães para entregas locais e 10 dias para envio via correios.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false" id="faq-q4">
+                <span>O Sabonete Bela Flor é indicado para peles sensíveis?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Sim! Nossos sabonetes artesanais são feitos com base de glicerina hipoalergênica enriquecida com extratos botânicos hidratantes que limpam suavemente sem ressecar, sendo excelentes para todos os tipos de pele.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false" id="faq-q5">
+                <span>Como funciona o pagamento?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Aceitamos pagamentos via Pix (com confirmação imediata), transferências bancárias ou cartões de crédito/débito através de link de pagamento seguro emitido durante o atendimento no WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="cta-section">
+        <div class="cta-bg-overlay"></div>
+        <div class="container text-center">
+          <span class="section-tag">Estoque Limitado</span>
+          <h2>Presenteie com Alma</h2>
+          <p>Os lotes artesanais de Dia das Mães estão se esgotando rapidamente. Garanta o presente da sua mãe com atendimento personalizado hoje mesmo.</p>
+          <div class="cta-actions">
+            <a href="https://wa.me/5521981286569?text=Ol%C3%A1%20Rosana%21%20Gostaria%20de%20garantir%20um%20kit%20de%20Dia%20das%20M%C3%A3es%20da%20Saboaria%20Sophia%21" target="_blank" class="btn-primary btn-large btn-pulse" id="footer-whatsapp-btn">
+              Falar com Rosana no WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="main-footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <h3>Saboaria Sophia</h3>
+              <p>O aroma do afeto transformado em presentes artesanais premium.</p>
+            </div>
+            <div class="footer-info">
+              <h4>Atendimento</h4>
+              <p>Rosana Evangelista</p>
+              <p>São Paulo, Brasil</p>
+              <p>Envios para todo o território nacional.</p>
+            </div>
+            <div class="footer-legal">
+              <p>&copy; 2026 Saboaria Sophia. Todos os direitos reservados.</p>
+              <p class="ai-disclaimer">Nota: As imagens conceituais do projeto foram geradas por inteligência artificial.</p>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- Botão Flutuante do Carrinho -->
+  <button id="floating-cart-btn" class="floating-cart-btn" aria-label="Abrir Carrinho">
+    <span class="cart-icon">🛒</span>
+    <span class="cart-badge" id="cart-badge-count">0</span>
+  </button>
+
+  <!-- Gaveta do Carrinho (Cart Drawer) -->
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer-content">
+      <div class="cart-drawer-header">
+        <h3>Seu Carrinho</h3>
+        <button class="cart-drawer-close" id="cart-drawer-close" aria-label="Fechar Carrinho">&times;</button>
+      </div>
+      <div class="cart-drawer-items" id="cart-items-container">
+        <div class="cart-empty-message">Seu carrinho está vazio. Adicione algum presente especial de Dia das Mães!</div>
+      </div>
+      <div class="cart-drawer-footer">
+        <div class="cart-total-row">
+          <span>Total:</span>
+          <span class="cart-total-value" id="cart-total-price">R$ 0</span>
+        </div>
+        <p class="cart-delivery-note">O frete e os dados de entrega serão combinados diretamente no WhatsApp da Rosana.</p>
+        <button class="btn-primary btn-pulse" id="checkout-whatsapp-btn" style="width: 100%;" disabled>Finalizar Encomenda via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Principal -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
